@@ -129,8 +129,9 @@ dialog::backdrop{background:rgba(0,0,0,.5);backdrop-filter:blur(4px)}
 #loader{position:fixed;inset:0;z-index:100;display:none;place-items:center;background:var(--background);font:400 clamp(2.5rem,8vw,5rem) var(--display);letter-spacing:-.03em}
 .js #loader{display:grid;animation:lh .6s ease 1.4s forwards}@keyframes lh{to{opacity:0;visibility:hidden}}
 #loader.done{opacity:0;visibility:hidden;transition:opacity .6s,visibility .6s}
-.hero{position:relative;isolation:isolate}
-.blobs{position:absolute;inset:-5% -5% auto;height:70%;z-index:-1;filter:blur(80px);opacity:.3;pointer-events:none}
+.hero{position:relative;isolation:isolate;overflow-x:clip}
+html,body{overflow-x:clip;max-width:100%}
+.blobs{position:absolute;inset:-5% 0 auto;height:70%;z-index:-1;filter:blur(80px);opacity:.3;pointer-events:none}
 .blobs i{position:absolute;border-radius:50%;background:var(--accent);width:45vmin;height:45vmin;animation:drift 18s ease-in-out infinite alternate}
 .blobs i:first-child{left:5%;top:5%}.blobs i:last-child{right:5%;top:25%;animation-duration:24s;opacity:.7}
 @keyframes drift{to{transform:translate(8vmin,6vmin) scale(1.25)}}
