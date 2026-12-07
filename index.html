@@ -5,7 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Fieldwork: Seed capital for founders working on what matters</title>
 <meta name="description" content="Fieldwork backs purpose-driven founders at seed with capital and a bench of 120+ operators who have scaled companies before.">
-<script>document.documentElement.className="js";try{var t=localStorage.getItem("theme");if(!t)t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.dataset.theme=t}catch(e){}</script>
+<meta property="og:title" content="Fieldwork: Seed capital for founders working on what matters"><meta property="og:description" content="Fieldwork backs purpose-driven founders at seed with capital and a bench of 120+ operators."><meta property="og:type" content="website"><meta name="twitter:card" content="summary"><meta name="theme-color" content="#1f4d3a">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon.svg" type="image/svg+xml">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Fieldwork","email":"hello@fieldwork.vc","address":{"@type":"PostalAddress","streetAddress":"Level 12, 40 Meridian Quay","addressLocality":"Docklands","addressRegion":"VIC","postalCode":"3008","addressCountry":"AU"}}</script>
+<script>document.documentElement.className="js";try{if(localStorage.getItem("motion")==="off")document.documentElement.dataset.motion="off";var fs=localStorage.getItem("fs");if(fs)document.documentElement.style.fontSize=fs+"%"}catch(e){}try{var t=localStorage.getItem("theme");if(!t)t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.dataset.theme=t}catch(e){}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500&family=Instrument+Serif&display=swap" rel="stylesheet">
@@ -70,9 +73,10 @@ h1{font-size:clamp(3rem,9vw,8rem);max-width:16ch;margin-top:24px}
 .acc .body{display:grid;grid-template-rows:0fr;transition:grid-template-rows .5s var(--ease)}
 .acc .open+.body{grid-template-rows:1fr}.acc .body>div{overflow:hidden;padding-left:48px}.acc .body p{max-width:60ch;padding-bottom:24px}
 .photos{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:48px}
-.photos div{aspect-ratio:2/3;border-radius:24px;background:var(--surface);overflow:hidden}
-.photos i{display:block;height:125%;margin-top:-12%;background:linear-gradient(160deg,color-mix(in srgb,var(--accent) 38%,var(--surface)),var(--surface) 75%)}
-.photos div:nth-child(2) i{background:linear-gradient(200deg,color-mix(in srgb,var(--accent) 22%,var(--surface)),var(--surface) 80%)}
+.tm{display:block;background:none;border:0;padding:0;text-align:left;cursor:pointer}.ph{display:block;aspect-ratio:2/3;border-radius:24px;overflow:hidden;background:var(--surface)}.tn{display:block;margin-top:12px;font:400 1.25rem var(--display)}.tr{display:block;font-size:.8rem}
+.ph i{display:block;height:125%;margin-top:-12%;background:linear-gradient(160deg,color-mix(in srgb,var(--accent) 38%,var(--surface)),var(--surface) 75%)}
+.ph img{display:block;width:100%;height:100%;object-fit:cover}
+.tm:nth-child(2) .ph i{background:linear-gradient(200deg,color-mix(in srgb,var(--accent) 22%,var(--surface)),var(--surface) 80%)}
 .filters{display:flex;flex-wrap:wrap;gap:8px;margin-top:32px}
 .filters button{min-height:44px;padding:0 20px;border-radius:999px;border:1px solid var(--border);background:none;cursor:pointer;transition:background .2s}
 .filters button:hover{background:var(--surface)}.filters button[aria-pressed=true]{background:var(--accent);color:var(--on-accent)}
@@ -102,10 +106,47 @@ footer address{font-style:normal;color:var(--text-secondary)}footer li{margin-to
 .legal{display:flex;flex-direction:column;gap:12px;margin-top:56px;font-size:.875rem;color:var(--text-secondary)}
 @media(min-width:768px){.legal{flex-direction:row;justify-content:space-between}}
 @media(prefers-reduced-motion:reduce){.js .reveal{transform:none;filter:none;transition:opacity .4s}.js .wi{transform:none;filter:none;transition:none}.marquee{animation:none}html{scroll-behavior:auto}}
+
+.sr{position:absolute;left:-9999px}
+.grid2{display:grid;gap:16px;margin-top:40px}@media(min-width:768px){.grid2{grid-template-columns:1fr 1fr}}
+.btnc{width:100%;height:100%;text-align:left;border:0;color:inherit;font:inherit;cursor:pointer}
+.card.flat{cursor:default}
+.ghost{background:none;color:inherit;border:1px solid var(--border)}
+fieldset{border:0;padding:0;margin:0;display:grid;gap:20px}fieldset[hidden]{display:none}
+.prog{height:4px;background:var(--border);border-radius:4px;overflow:hidden}.prog i{display:block;height:100%;width:33%;background:var(--accent);transition:width .5s var(--ease)}
+.row{display:flex;gap:8px;flex-wrap:wrap}
+dialog{border:0;border-radius:24px;padding:0;max-width:min(92vw,520px);width:100%;background:var(--background);color:var(--text-primary)}
+dialog::backdrop{background:rgba(0,0,0,.5);backdrop-filter:blur(4px)}
+.dpad{padding:28px}.dpad h3{font-size:2rem}
+.slider{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:40px;scrollbar-width:none}.slider::-webkit-scrollbar{display:none}
+.slider blockquote{flex:0 0 min(88%,520px);scroll-snap-align:start;margin:0}
+.press{display:flex;flex-wrap:wrap;gap:12px 40px;margin-top:16px;font:400 1.75rem var(--display);color:var(--text-secondary)}
+.charts{display:grid;gap:16px;margin-top:16px}@media(min-width:768px){.charts{grid-template-columns:1fr 1fr}}
+.seg{transition:stroke-dasharray 1.2s var(--ease)}
+.bar{display:grid;grid-template-columns:90px 1fr 24px;gap:12px;align-items:center;margin-top:14px}.bar i{display:block;height:8px;border-radius:4px;background:var(--accent);width:0;transition:width 1.2s var(--ease)}
+.legend{display:flex;flex-wrap:wrap;gap:8px 16px;margin-top:12px;font-size:.875rem}.legend b{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px}
+.prefs{display:flex;flex-wrap:wrap;gap:8px;margin-top:40px}.prefs button{min-height:44px;min-width:44px;padding:0 14px;border-radius:999px;border:1px solid var(--border);background:none;cursor:pointer}.prefs button:hover{background:var(--surface)}
+#loader{position:fixed;inset:0;z-index:100;display:none;place-items:center;background:var(--background);font:400 clamp(2.5rem,8vw,5rem) var(--display);letter-spacing:-.03em}
+.js #loader{display:grid;animation:lh .6s ease 1.4s forwards}@keyframes lh{to{opacity:0;visibility:hidden}}
+#loader.done{opacity:0;visibility:hidden;transition:opacity .6s,visibility .6s}
+.hero{position:relative;isolation:isolate}
+.blobs{position:absolute;inset:-5% -5% auto;height:70%;z-index:-1;filter:blur(80px);opacity:.3;pointer-events:none}
+.blobs i{position:absolute;border-radius:50%;background:var(--accent);width:45vmin;height:45vmin;animation:drift 18s ease-in-out infinite alternate}
+.blobs i:first-child{left:5%;top:5%}.blobs i:last-child{right:5%;top:25%;animation-duration:24s;opacity:.7}
+@keyframes drift{to{transform:translate(8vmin,6vmin) scale(1.25)}}
+#cur{position:fixed;top:-18px;left:-18px;width:36px;height:36px;border:1.5px solid var(--accent);border-radius:50%;pointer-events:none;z-index:90;opacity:0;transition:opacity .3s,width .3s,height .3s,margin .3s,background .3s}
+#cur.on{opacity:1}#cur.big{width:56px;height:56px;margin:-10px 0 0 -10px;background:color-mix(in srgb,var(--accent) 15%,transparent)}
+#cookie{position:fixed;left:16px;right:16px;bottom:16px;max-width:560px;z-index:65;display:flex;flex-wrap:wrap;align-items:center;gap:12px;background:var(--surface);border:1px solid var(--border);border-radius:24px;padding:16px 20px}
+#cookie[hidden]{display:none}#cookie p{flex:1 1 200px;font-size:.875rem}
+.wa{position:fixed;left:20px;bottom:20px;width:48px;height:48px;border-radius:50%;background:#25d366;color:#073b1d;display:grid;place-items:center;z-index:55;transition:transform .3s var(--ease)}.wa:hover{transform:scale(1.08)}.wa svg{width:24px;height:24px}
+[data-motion=off] *,[data-motion=off] *::before,[data-motion=off] *::after{animation:none!important;transition:none!important}
+@media(prefers-reduced-motion:reduce){#loader{display:none!important}.blobs i{animation:none}}
 </style>
 </head>
 <body>
 <div id="bar" aria-hidden="true"></div>
+<div id="loader" aria-hidden="true">Fieldwork</div>
+<div id="cur" aria-hidden="true"></div>
 <header><div class="wrap">
   <nav class="nav" aria-label="Main">
     <a class="logo" href="#top">Fieldwork</a>
@@ -118,7 +159,7 @@ footer address{font-style:normal;color:var(--text-secondary)}footer li{margin-to
 </div></header>
 
 <main id="top">
-<section class="wrap" style="padding-top:64px">
+<section class="wrap hero" style="padding-top:64px"><div class="blobs" aria-hidden="true"><i></i><i></i></div>
   <p class="eyebrow">Seed-stage venture · Melbourne</p>
   <h1 id="h1">Early capital for founders working on what matters.</h1>
   <p class="reveal" style="--i:8;margin-top:40px;display:flex;flex-wrap:wrap;align-items:center;gap:20px"><a class="btn" href="#pitch">Get funded →</a><span class="muted">We reply within two weeks.</span></p>
@@ -142,7 +183,7 @@ footer address{font-style:normal;color:var(--text-secondary)}footer li{margin-to
 <section class="wrap" id="operators">
   <p class="eyebrow">02 / Operators</p><h2 class="h2" style="max-width:18ch">Operators who invest. Investors who’ve operated.</h2>
   <a class="btn" style="margin-top:32px" href="#pitch">Meet the 120+ operators</a>
-  <div class="photos" role="img" aria-label="Placeholder: team working sessions"><div class="reveal"><i data-p=".06"></i></div><div class="reveal" style="--i:1"><i data-p=".12"></i></div><div class="reveal" style="--i:2"><i data-p=".08"></i></div></div>
+  <div class="photos"><button class="tm reveal" style="--i:0" data-t="0"><span class="ph"><i data-p=".06"><img src="op1.jpg" alt="" width="800" height="1200" loading="lazy" onerror="this.remove()"></i></span><span class="tn">Maya Okafor</span><span class="muted tr">Operator · former COO, marketplace scale-up</span></button><button class="tm reveal" style="--i:1" data-t="1"><span class="ph"><i data-p=".12"><img src="op2.jpg" alt="" width="800" height="1200" loading="lazy" onerror="this.remove()"></i></span><span class="tn">Daniel Reyes</span><span class="muted tr">Operator · fintech founder, two exits</span></button><button class="tm reveal" style="--i:2" data-t="2"><span class="ph"><i data-p=".08"><img src="op3.jpg" alt="" width="800" height="1200" loading="lazy" onerror="this.remove()"></i></span><span class="tn">Priya Nair</span><span class="muted tr">Operator · health-tech product leader</span></button></div>
   <div class="reveal" style="margin-top:40px;max-width:60ch"><p class="muted" style="font-size:1.125rem">Former founders and senior operators from high-growth marketplaces, fintechs and health companies. They’ve hired the first hundred people, rebuilt the pricing model at midnight and survived the Series B.</p><p style="margin-top:16px;font:400 1.875rem var(--display)">They see the walls before you hit them.</p></div>
 </section>
 
@@ -158,6 +199,7 @@ footer address{font-style:normal;color:var(--text-secondary)}footer li{margin-to
   <p class="eyebrow">04 / Impact</p><h2 class="h2">Seven SDGs, reported yearly.</h2>
   <p class="muted" style="margin-top:16px;max-width:55ch">Each company is mapped to the UN Sustainable Development Goals and reported against annually.</p>
   <div class="grid3" id="goals"></div>
+  <div class="charts" id="charts"></div>
 </section>
 
 <section class="wrap" id="notes">
@@ -165,20 +207,36 @@ footer address{font-style:normal;color:var(--text-secondary)}footer li{margin-to
   <div class="notes" id="notelist"></div>
 </section>
 
-<section class="wrap" id="faq"><p class="eyebrow">06 / FAQ</p><h2 class="h2">Questions, answered.</h2><ul class="acc" id="faq-list"></ul></section>
+<section class="wrap" id="tools"><p class="eyebrow">06 / Tools</p><h2 class="h2">Run the numbers.</h2>
+  <div class="grid2">
+    <form class="card flat" id="calc" onsubmit="return false" style="max-width:none"><h3 style="font-size:2rem">Funding calculator</h3>
+      <label>Amount you’re raising ($)<input class="f" id="cr" type="number" min="0" step="10000" value="500000" inputmode="numeric"></label>
+      <label>Pre-money valuation ($)<input class="f" id="cp" type="number" min="0" step="100000" value="4500000" inputmode="numeric"></label>
+      <p id="calcout" role="status"></p><p class="muted" style="font-size:.8rem">Illustrative only. Not financial advice.</p></form>
+    <form class="card flat" id="quiz" onsubmit="return false" style="max-width:none"></form>
+  </div>
+</section>
+
+<section class="wrap" id="voices"><p class="eyebrow">07 / Founder stories</p><h2 class="h2">What founders say.</h2>
+  <div class="slider" id="slider" tabindex="0" aria-label="Founder testimonials"></div>
+  <div class="row" style="margin-top:16px"><button class="icon-btn" id="prev" aria-label="Previous story">←</button><button class="icon-btn" id="next" aria-label="Next story">→</button></div>
+  <p class="eyebrow" style="margin-top:56px">As featured in</p>
+  <div class="press"><span>The Meridian Review</span><span>Founders Weekly</span><span>Seed &amp; Soil</span><span>Capital Quarterly</span></div>
+</section>
+
+<section class="wrap" id="faq"><p class="eyebrow">08 / FAQ</p><h2 class="h2">Questions, answered.</h2><ul class="acc" id="faq-list"></ul></section>
 
 <section class="wrap" id="pitch" style="padding-bottom:0">
   <div class="big-cta">
     <h2 class="h2" style="margin-top:0">Tell us what you’re building.</h2>
     <p style="margin:16px 0 32px;opacity:.85">Apply in 10 minutes. We reply within two weeks.</p>
-    <form id="pform" style="color:var(--text-primary);background:var(--background);border-radius:24px;padding:24px">
+    <form id="pform" style="color:var(--text-primary);background:var(--background);border-radius:24px;padding:24px;max-width:none">
+      <div class="prog" aria-hidden="true"><i id="pbar"></i></div><p class="eyebrow" id="pstep">Step 1 of 3</p>
       <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
-      <label>Your name<input class="f" name="name" required autocomplete="name"></label>
-      <label>Email<input class="f" name="email" type="email" required autocomplete="email"></label>
-      <label>Company<input class="f" name="company" required></label>
-      <label>Stage<select class="f" name="stage"><option>Idea</option><option>Pre-seed</option><option>Seed</option><option>Series A</option></select></label>
-      <label>What are you building?<textarea class="f" name="message" rows="5" required minlength="20"></textarea></label>
-      <div><button class="btn" type="submit">Send application</button></div>
+      <fieldset><legend class="sr">About you</legend><label>Your name<input class="f" name="name" required autocomplete="name"></label><label>Email<input class="f" name="email" type="email" required autocomplete="email"></label></fieldset>
+      <fieldset hidden><legend class="sr">Your company</legend><label>Company<input class="f" name="company" required></label><label>Stage<select class="f" name="stage"><option>Idea</option><option>Pre-seed</option><option>Seed</option><option>Series A</option></select></label></fieldset>
+      <fieldset hidden><legend class="sr">Your pitch</legend><label>What are you building?<textarea class="f" name="message" rows="5" required minlength="20"></textarea></label></fieldset>
+      <div class="row"><button class="btn ghost" type="button" id="pback" hidden>Back</button><button class="btn" type="button" id="pnext">Next</button><button class="btn" type="submit" id="psub" hidden>Send application</button></div>
       <p role="status" id="pmsg" class="err"></p>
     </form>
   </div>
@@ -200,12 +258,16 @@ footer address{font-style:normal;color:var(--text-secondary)}footer li{margin-to
       <p style="margin-top:16px"><a href="mailto:hello@fieldwork.vc">hello@fieldwork.vc</a> <button class="copy" id="copy" type="button">Copy</button><br><a href="tel:+61390000000">+61 3 9000 0000</a></p></address>
     <div><p class="eyebrow">Firm</p><ul><li><a href="#approach">Approach</a></li><li><a href="#operators">Operators</a></li></ul></div>
     <div><p class="eyebrow">Portfolio</p><ul><li><a href="#portfolio">Companies</a></li><li><a href="#impact">Impact report</a></li></ul></div>
-    <div><p class="eyebrow">Founders</p><ul><li><a href="#pitch">Get funded</a></li><li><a href="#faq">FAQ</a></li></ul></div>
+    <div><p class="eyebrow">Founders</p><ul><li><a href="#pitch">Get funded</a></li><li><a href="#tools">Tools</a></li><li><a href="#voices">Founder stories</a></li><li><a href="#faq">FAQ</a></li></ul></div>
     <div><p class="eyebrow">Notes</p><ul><li><a href="#notes">The Furrow</a></li></ul></div>
   </div>
+  <div class="prefs" role="group" aria-label="Display settings"><button id="fsm" aria-label="Smaller text">A−</button><button id="fsp" aria-label="Larger text">A+</button><button id="mot"></button><button id="lang">ES</button><button id="inst" hidden>Install app</button></div>
   <div class="legal"><p>© 2026 Fieldwork Capital Partners Pty Ltd</p><p>Planted in Melbourne. Built by Agbo Leonard.</p></div>
 </div></footer>
 
+<dialog id="dlg"><div class="dpad"><div id="dbody"></div><div class="row" style="margin-top:24px"><a class="btn" href="#pitch" data-close>Talk to us</a><button class="btn ghost" data-close>Close</button></div></div></dialog>
+<div id="cookie" role="dialog" aria-label="Cookie notice" hidden><p>We use cookies for privacy-friendly analytics only.</p><button class="btn" id="cok">Accept</button><button class="btn ghost" id="cno">Decline</button></div>
+<a class="wa" id="wa" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3z"/></svg></a>
 <div id="toast" role="status" aria-live="polite"></div>
 <button id="top-btn" aria-label="Back to top">↑</button>
 
@@ -227,7 +289,9 @@ const notes = [["Why we underwrite the founder, not the deck","Perspective · Oc
 
 /* ---- Helpers ---- */
 const $ = id => document.getElementById(id);
-const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches || document.documentElement.dataset.motion === "off";
+const fine = matchMedia("(hover: hover) and (pointer: fine)").matches;
+const WHATSAPP = "61390000000", PLAUSIBLE_DOMAIN = ""; // set your number and analytics domain
 const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } }), { threshold: .15 });
 const watch = () => document.querySelectorAll(".reveal:not(.in)").forEach(el => io.observe(el));
 
@@ -246,18 +310,40 @@ function drawCards() {
   let list = portfolio.filter(p => (filt === "All" || p[3] === filt) && (!q || (p[0] + p[1] + p[2]).toLowerCase().includes(q)));
   if ($("sort").value === "az") list = [...list].sort((a, b) => a[0].localeCompare(b[0]));
   $("empty").hidden = list.length > 0;
-  $("cards").innerHTML = list.map(([n, t, m, s]) => `<li><div class="card" style="height:100%"><h3>${n}</h3><p class="muted" style="margin-top:8px">${t}</p><p style="margin-top:24px;font-size:.875rem">${m} · ${s}</p></div></li>`).join("");
+  $("cards").innerHTML = list.map(([n, t, m, s]) => `<li><button class="card btnc" data-c="${row.indexOf(n)}"><h3>${n}</h3><p class="muted" style="margin-top:8px">${t}</p><p style="margin-top:24px;font-size:.875rem">${m} · ${s}</p></button></li>`).join("");
 }
 $("filters").innerHTML = ["All", "SDG 3", "SDG 4", "SDG 8"].map((x, i) => `<button aria-pressed="${i === 0}">${x}</button>`).join("");
 $("filters").onclick = e => { const b = e.target.closest("button"); if (!b) return; $("filters").querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", x === b)); filt = b.textContent; drawCards(); };
 drawCards(); $("q").oninput = drawCards; $("sort").onchange = drawCards;
 document.addEventListener("click", e => { const b = e.target.closest(".acc button"); if (!b) return; b.closest(".acc").querySelectorAll("button").forEach(x => { const on = x === b; x.classList.toggle("open", on); x.setAttribute("aria-expanded", on); }); });
 
+/* ---- Team, stories, charts, tools ---- */
+const team = [["Maya Okafor","Operator · former COO, marketplace scale-up","Maya has taken operations from 10 to 400 people. She mentors founders on hiring, pricing and the first big enterprise deal."],["Daniel Reyes","Operator · fintech founder, two exits","Daniel built and sold two payments companies. He helps founders with fundraising and regulators."],["Priya Nair","Operator · health-tech product leader","Priya led product at two health-tech companies through clinical trials and launch."]];
+const voices = [["Fieldwork’s operators found the problem in our pricing in one call. It saved us a quarter.","Founder, Tallyhouse"],["They backed us before we had revenue and never once pushed us off our mission.","Founder, Little Acre"],["The best investors I have worked with. Fast replies, honest feedback.","Founder, Pawprint Bio"]];
+$("slider").innerHTML = voices.map(([q, a]) => `<blockquote class="card flat"><p style="font:400 1.75rem/1.2 var(--display)">“${q}”</p><p class="muted" style="margin-top:20px">${a}</p></blockquote>`).join("");
+$("prev").onclick = () => $("slider").scrollBy({ left: -$("slider").clientWidth * .8, behavior: "smooth" });
+$("next").onclick = () => $("slider").scrollBy({ left: $("slider").clientWidth * .8, behavior: "smooth" });
+const cols = ["var(--accent)", "color-mix(in srgb,var(--accent) 55%,var(--surface))", "color-mix(in srgb,var(--accent) 28%,var(--surface))"];
+let off = 0;
+const rings = goals.map(([g], i) => { const pct = portfolio.filter(p => p[3] === g).length / portfolio.length * 100; const c = `<circle class="seg" cx="21" cy="21" r="15.9155" fill="none" stroke="${cols[i]}" stroke-width="6" style="stroke-dasharray:0 100" data-d="${pct} ${100 - pct}" stroke-dashoffset="${-off}" transform="rotate(-90 21 21)"/>`; off += pct; return c; }).join("");
+const stages = {}; portfolio.forEach(p => { const k = p[2].split(" · ")[1]; stages[k] = (stages[k] || 0) + 1; });
+$("charts").innerHTML = `<figure class="card flat" style="margin:0"><p class="eyebrow">Portfolio by goal</p><svg viewBox="0 0 42 42" style="width:200px;max-width:100%;margin-top:12px" role="img" aria-label="Donut chart of companies by goal">${rings}</svg><div class="legend">${goals.map(([g], i) => `<span><b style="background:${cols[i]}"></b>${g}</span>`).join("")}</div></figure><figure class="card flat" style="margin:0"><p class="eyebrow">Portfolio by stage</p>${Object.entries(stages).map(([k, n]) => `<div class="bar"><span>${k}</span><i data-w="${n / portfolio.length * 100}"></i><b class="num">${n}</b></div>`).join("")}</figure>`;
+new IntersectionObserver((es, o) => es.forEach(e => { if (!e.isIntersecting) return; o.disconnect(); e.target.querySelectorAll(".seg").forEach(c => c.style.strokeDasharray = c.dataset.d); e.target.querySelectorAll("[data-w]").forEach(b => b.style.width = b.dataset.w + "%"); }), { threshold: .3 }).observe($("charts"));
+const money = n => "$" + Math.round(n).toLocaleString("en-US");
+function calc() { const r = +$("cr").value || 0, p = +$("cp").value || 0, post = r + p; $("calcout").innerHTML = r > 0 && p > 0 ? `Post-money valuation: <strong class="num">${money(post)}</strong><br>Investor ownership: <strong class="num">${(r / post * 100).toFixed(1)}%</strong><br>Founder dilution: <strong class="num">${(r / post * 100).toFixed(1)}%</strong>` : "Enter both amounts."; }
+$("calc").oninput = calc; calc();
+const qz = [["What stage are you at?", ["Idea", "Prototype", "Paying customers", "Growing revenue"]], ["How big is your team?", ["Solo", "2 to 3", "4 to 10", "10+"]], ["Does your work meet a real social or economic need?", ["Not really", "Somewhat", "Yes", "Yes, and we can measure it"]]];
+$("quiz").innerHTML = `<h3 style="font-size:2rem">Are we a fit?</h3>` + qz.map(([q, o], i) => `<label>${q}<select class="f" name="q${i}">${o.map((x, j) => `<option value="${j}">${x}</option>`).join("")}</select></label>`).join("") + `<div><button class="btn" type="button" id="qgo">See result</button></div><p id="qout" role="status"></p>`;
+$("qgo").onclick = () => { const t = [...$("quiz").querySelectorAll("select")].reduce((a, x) => a + +x.value, 0); $("qout").innerHTML = (t >= 6 ? "<strong>Strong fit.</strong> You look like the founders we back." : t >= 3 ? "<strong>Possible fit.</strong> Tell us more and we’ll take a look." : "<strong>Not yet.</strong> Come back when you have early traction.") + ` <a href="#pitch" style="text-decoration:underline">Apply →</a>`; };
+
 /* ---- Hero words ---- */
 const h1 = $("h1"), title = h1.textContent;
-h1.setAttribute("aria-label", title);
-h1.innerHTML = title.split(" ").map((w, i) => `<span class="w" aria-hidden="true"><span class="wi" style="--i:${i}">${w}</span></span>`).join(" ");
-requestAnimationFrame(() => requestAnimationFrame(() => h1.classList.add("go")));
+function drawTitle(t) {
+  h1.setAttribute("aria-label", t); h1.classList.remove("go");
+  h1.innerHTML = t.split(" ").map((w, i) => `<span class="w" aria-hidden="true"><span class="wi" style="--i:${i}">${w}</span></span>`).join(" ");
+  requestAnimationFrame(() => requestAnimationFrame(() => h1.classList.add("go")));
+}
+drawTitle(title);
 document.querySelectorAll("section:not(#top) h2, .photos > div, .big-cta, #pform").forEach(el => el.classList.add("reveal"));
 watch();
 
@@ -316,13 +402,73 @@ if (matchMedia("(hover: hover) and (pointer: fine)").matches && !reduce) {
   document.addEventListener("pointermove", e => {
     const b = e.target.closest(".btn");
     if (b) { const r = b.getBoundingClientRect(); b.style.transform = `translate(${((e.clientX - r.left - r.width / 2) * .15).toFixed(1)}px,${((e.clientY - r.top - r.height / 2) * .25).toFixed(1)}px)`; }
-    const c = e.target.closest(".card");
+    const c = e.target.closest(".card:not(.flat)");
     if (c) { const r = c.getBoundingClientRect(), x = (e.clientX - r.left) / r.width, y = (e.clientY - r.top) / r.height;
       c.style.setProperty("--px", x * 100 + "%"); c.style.setProperty("--py", y * 100 + "%");
       c.style.transform = `perspective(900px) rotateX(${((.5 - y) * 4).toFixed(2)}deg) rotateY(${((x - .5) * 4).toFixed(2)}deg) translateY(-4px)`; }
   });
   document.addEventListener("pointerout", e => { const el = e.target.closest(".btn, .card"); if (el && !el.contains(e.relatedTarget)) el.style.transform = ""; });
 }
+
+/* ---- Popups (team + companies) ---- */
+const dlg = $("dlg");
+document.addEventListener("click", e => {
+  if (e.target === dlg || e.target.closest("[data-close]")) { dlg.close(); return; }
+  const t = e.target.closest("[data-t]"), c = e.target.closest("[data-c]");
+  if (t) { const [n, r, b] = team[+t.dataset.t]; $("dbody").innerHTML = `<h3>${n}</h3><p class="muted" style="margin:4px 0 16px">${r}</p><p>${b}</p>`; dlg.showModal(); }
+  if (c) { const [n, d, m, g] = portfolio[+c.dataset.c]; $("dbody").innerHTML = `<h3>${n}</h3><p class="muted" style="margin:4px 0 16px">${m} · ${g}</p><p>${d}</p>`; dlg.showModal(); }
+});
+
+/* ---- Multi-step pitch form with saved draft ---- */
+const pf = $("pform"), steps = [...pf.querySelectorAll("fieldset")]; let st = 0;
+const showStep = n => { st = n; steps.forEach((f, i) => f.hidden = i !== n); $("pstep").textContent = `Step ${n + 1} of 3`; $("pbar").style.width = (n + 1) / 3 * 100 + "%"; $("pback").hidden = n === 0; $("pnext").hidden = n === 2; $("psub").hidden = n !== 2; };
+$("pnext").onclick = () => { const bad = [...steps[st].querySelectorAll("input,select,textarea")].find(x => !x.checkValidity()); if (bad) { bad.reportValidity(); return; } showStep(st + 1); };
+$("pback").onclick = () => showStep(st - 1);
+pf.addEventListener("keydown", e => { if (e.key === "Enter" && e.target.tagName !== "TEXTAREA") { e.preventDefault(); if (st < 2) $("pnext").click(); } });
+try { const d = JSON.parse(localStorage.getItem("draft") || "{}"); for (const k in d) if (pf.elements[k]) pf.elements[k].value = d[k]; } catch (e) {}
+pf.addEventListener("input", () => { try { const d = Object.fromEntries(new FormData(pf)); delete d.website; localStorage.setItem("draft", JSON.stringify(d)); } catch (e) {} });
+pf.addEventListener("reset", () => { try { localStorage.removeItem("draft"); } catch (e) {} showStep(0); });
+showStep(0);
+
+/* ---- Loader, cursor, WhatsApp ---- */
+addEventListener("load", () => setTimeout(() => $("loader").classList.add("done"), 500));
+$("wa").href = "https://wa.me/" + WHATSAPP;
+if (fine && !reduce) {
+  const ring = $("cur"); let x = 0, y = 0, tx = 0, ty = 0, on = false;
+  const loop = () => { x += (tx - x) * .18; y += (ty - y) * .18; ring.style.transform = `translate(${x}px,${y}px)`; requestAnimationFrame(loop); };
+  addEventListener("pointermove", e => { tx = e.clientX; ty = e.clientY; if (!on) { on = true; x = tx; y = ty; ring.classList.add("on"); loop(); } });
+  document.addEventListener("pointerover", e => ring.classList.toggle("big", !!e.target.closest("a,button,input,select,textarea")));
+}
+
+/* ---- Language (EN/ES), text size, motion ---- */
+const es = { "Approach": "Enfoque", "Portfolio": "Cartera", "Operators": "Operadores", "Impact": "Impacto", "Notes": "Notas", "FAQ": "Preguntas", "Get funded": "Obtén financiación", "Get funded →": "Obtén financiación →", "Seed-stage venture · Melbourne": "Capital semilla · Melbourne", "We reply within two weeks.": "Respondemos en dos semanas.", "Tell us what you’re building.": "Cuéntanos qué estás construyendo.", "Apply in 10 minutes. We reply within two weeks.": "Postula en 10 minutos. Respondemos en dos semanas." };
+const titleEs = "Capital temprano para fundadores que trabajan en lo que importa.";
+let lang = "en";
+function setLang(l) {
+  lang = l; document.documentElement.lang = l; $("lang").textContent = l === "es" ? "EN" : "ES";
+  document.querySelectorAll("header a, .hero .eyebrow, .hero .btn, .hero span.muted, #pitch h2.h2, #pitch .big-cta > p").forEach(el => {
+    if (el.children.length) return; if (!el.dataset.en) el.dataset.en = el.textContent.trim();
+    el.textContent = l === "es" ? (es[el.dataset.en] || el.dataset.en) : el.dataset.en;
+  });
+  drawTitle(l === "es" ? titleEs : title);
+  try { localStorage.setItem("lang", l); } catch (e) {}
+}
+$("lang").onclick = () => setLang(lang === "en" ? "es" : "en");
+try { if (localStorage.getItem("lang") === "es") setLang("es"); } catch (e) {}
+let fs = 100; try { fs = +localStorage.getItem("fs") || 100; } catch (e) {}
+const setFs = n => { fs = n; document.documentElement.style.fontSize = n + "%"; try { localStorage.setItem("fs", n); } catch (e) {} };
+$("fsm").onclick = () => setFs(Math.max(fs - 10, 90)); $("fsp").onclick = () => setFs(Math.min(fs + 10, 130));
+$("mot").textContent = reduce ? "Motion: off" : "Motion: on";
+$("mot").onclick = () => { try { localStorage.setItem("motion", document.documentElement.dataset.motion === "off" ? "on" : "off"); } catch (e) {} location.reload(); };
+
+/* ---- Cookies, analytics, install ---- */
+function loadAnalytics() { if (!PLAUSIBLE_DOMAIN) return; const a = document.createElement("script"); a.defer = true; a.dataset.domain = PLAUSIBLE_DOMAIN; a.src = "https://plausible.io/js/script.js"; document.head.appendChild(a); }
+try { const c = localStorage.getItem("consent"); if (!c) setTimeout(() => $("cookie").hidden = false, 1200); else if (c === "yes") loadAnalytics(); } catch (e) {}
+const consent = v => { try { localStorage.setItem("consent", v); } catch (e) {} $("cookie").hidden = true; if (v === "yes") loadAnalytics(); };
+$("cok").onclick = () => consent("yes"); $("cno").onclick = () => consent("no");
+let dip; addEventListener("beforeinstallprompt", e => { e.preventDefault(); dip = e; $("inst").hidden = false; });
+$("inst").onclick = async () => { dip.prompt(); await dip.userChoice; $("inst").hidden = true; };
+if ("serviceWorker" in navigator && location.protocol.startsWith("http")) navigator.serviceWorker.register("sw.js").catch(() => {});
 
 /* ---- Forms (Formspree) ---- */
 function send(form, msg, ok, btnText) {
